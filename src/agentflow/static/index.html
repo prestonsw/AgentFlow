@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>agentflow</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="static/app.css">
+</head>
+<body>
+<header id="bar"></header>
+<main id="main">
+  <aside id="people" aria-label="Agents and activity"></aside>
+  <section id="stage">
+    <div id="canvas" tabindex="0" aria-label="Claims canvas">
+      <svg id="wires" aria-hidden="true"><g></g></svg>
+      <div id="world"></div>
+    </div>
+    <div id="compare" hidden></div>
+    <div id="home" hidden></div>
+    <div id="frame" hidden></div>
+    <div id="turn" hidden></div>
+    <div id="notice" role="status"></div>
+  </section>
+  <aside id="detail" aria-label="Details" hidden></aside>
+</main>
+<script type="module" src="static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "model": "claude-opus-5-6",
+  "effort": "medium",
+  "searches_per_agent": 12,
+  "agents_at_once": 4,
+  "teams": [
+    {
+      "id": "a",
+      "name": "Team A",
+      "researchers": [
+        {
+          "name": "Documents researcher",
+          "lens": "original documents. Company filings and releases, regulators, laws, court records, official statistics."
+        },
+        {
+          "name": "Outside researcher",
+          "lens": "everyone who is not the subject of the question. Customers, payers, competitors, academics, market data, trade press."
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Team B",
+      "researchers": [
+        {
+          "name": "Documents researcher",
+          "lens": "original documents. Company filings and releases, regulators, laws, court records, official statistics."
+        },
+        {
+          "name": "Outside researcher",
+          "lens": "everyone who is not the subject of the question. Customers, payers, competitors, academics, market data, trade press."
+        }
+      ]
+    }
+  ]
+}
